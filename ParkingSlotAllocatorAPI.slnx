@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11723.231 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingSlotAllocatorAPI", "PracticeWebAPI\ParkingSlotAllocatorAPI.csproj", "{C8FBF4E3-2E51-2BEC-91DC-EF1F7E74F036}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingSlotAllocatorAPI.Tests", "ParkingSlotAllocatorAPI.Tests\ParkingSlotAllocatorAPI.Tests.csproj", "{D6A9C870-3C05-4A42-B687-0C842C076BFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C8FBF4E3-2E51-2BEC-91DC-EF1F7E74F036}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8FBF4E3-2E51-2BEC-91DC-EF1F7E74F036}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8FBF4E3-2E51-2BEC-91DC-EF1F7E74F036}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8FBF4E3-2E51-2BEC-91DC-EF1F7E74F036}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6A9C870-3C05-4A42-B687-0C842C076BFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6A9C870-3C05-4A42-B687-0C842C076BFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6A9C870-3C05-4A42-B687-0C842C076BFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6A9C870-3C05-4A42-B687-0C842C076BFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C2DE66E-BF07-4E8C-96F8-6BEC20FAA4BB}
+	EndGlobalSection
+EndGlobal
