@@ -10,6 +10,7 @@ namespace ParkingSlotAllocatorAPI.Controllers
 
     // Base Route -> /Parking
     [Route("[controller]")]
+    [Authorize]
     public class ParkingController : ControllerBase
     {
         // Dependency Injection
@@ -59,7 +60,7 @@ namespace ParkingSlotAllocatorAPI.Controllers
         // Supports Pagination, Sorting and Filtering
         // JWT Authentication Required
         // =====================================================
-        [Authorize]
+        
         [HttpGet("all")]
         public async Task<ActionResult> GetAllVehicles(
             [FromQuery] VehicleFilterRequest request)
